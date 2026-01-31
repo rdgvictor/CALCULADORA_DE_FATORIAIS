@@ -1,0 +1,1 @@
+Meu segundo projeto em Go (Golang). Desenvolvi uma calculadora de fatorial utilizando a linguagem, aplicando lógica de programação, funções e entrada de dados. O programa recebe um número inteiro informado pelo usuário e calcula o seu fatorial, exibindo o resultado de forma clara no terminal.
